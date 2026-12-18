@@ -28,5 +28,5 @@ requests==2.32.3
 requests-oauthlib==2.0.0
 setuptools==75.8.0
 six==1.17.0
-sqlparse==0.5.3
+sqlparse==0.6.0
 urllib3==2.3.0
